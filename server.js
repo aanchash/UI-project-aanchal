@@ -9,7 +9,7 @@ const io = socketIo(server);
 const PORT = process.env.PORT || 3001;
 
 // Serve static files
-app.use(express.static(__dirname + '/public'));
+app.use(express.static('public'));
 
 // Store active users and rooms
 let users = new Set();
