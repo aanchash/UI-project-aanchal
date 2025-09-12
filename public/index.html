@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Real-Time Chat Application</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="login-container" class="centered">
+    <h2>Join Chat</h2>
+    <input type="text" id="username-input" placeholder="Enter username" maxlength="20" />
+    <button id="login-btn">Join</button>
+    <p id="login-error" class="error"></p>
+  </div>
+
+  <div id="chat-container" class="hidden">
+    <aside id="room-list-container">
+      <h3>Chat Rooms</h3>
+      <ul id="room-list"></ul>
+      <input type="text" id="new-room-input" placeholder="New room name" maxlength="30" />
+      <button id="create-room-btn">Create Room</button>
+      <p id="room-error" class="error"></p>
+    </aside>
+
+    <main id="chat-room">
+      <header>
+        <h3 id="current-room-name">Select a room</h3>
+        <button id="leave-room-btn" class="hidden">Leave Room</button>
+      </header>
+      <section id="messages"></section>
+      <form id="message-form" class="hidden">
+        <input type="text" id="message-input" placeholder="Type a message" autocomplete="off" maxlength="500" />
+        <button type="submit">Send</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
