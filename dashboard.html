@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cruise Ship Management - Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Welcome to Cruise Ship Management</h1>
+            <button onclick="logout()">Logout</button>
+        </header>
+        <div class="dashboard">
+            <div class="service-card">
+                <h3>Catering Orders</h3>
+                <p>Order snacks, food, and beverages</p>
+                <button onclick="window.location.href='catering.html'">Order Now</button>
+            </div>
+            <div class="service-card">
+                <h3>Stationery Orders</h3>
+                <p>Order gift items, chocolates, and books</p>
+                <button onclick="window.location.href='stationery.html'">Order Now</button>
+            </div>
+            <div class="service-card">
+                <h3>Resort Movies</h3>
+                <p>Reserve movie tickets</p>
+                <button onclick="window.location.href='movies.html'">Reserve</button>
+            </div>
+            <div class="service-card">
+                <h3>Beauty Salon</h3>
+                <p>Book salon services</p>
+                <button onclick="window.location.href='salon.html'">Book Now</button>
+            </div>
+            <div class="service-card">
+                <h3>Fitness Center</h3>
+                <p>Reserve equipment and schedule time</p>
+                <button onclick="window.location.href='fitness.html'">Reserve</button>
+            </div>
+            <div class="service-card">
+                <h3>Party Hall</h3>
+                <p>Book party halls for events</p>
+                <button onclick="window.location.href='party.html'">Book Now</button>
+            </div>
+        </div>
+    </div>
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="app.js"></script>
+    <script>
+        // Check if user is logged in
+        firebase.auth().onAuthStateChanged((user) => {
+            if (!user) {
+                window.location.href = 'index.html';
+            }
+        });
+    </script>
+</body>
+</html>

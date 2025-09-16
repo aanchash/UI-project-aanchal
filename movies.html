@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Resort Movies Reservation</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Resort Movies Reservation</h1>
+        <button onclick="window.location.href='dashboard.html'">Back to Dashboard</button>
+        <form id="movies-form">
+            <div class="form-group">
+                <label for="film">Select Film:</label>
+                <select id="film" name="film" required>
+                    <option value="">Choose a film</option>
+                    <option value="action-movie">Action Movie</option>
+                    <option value="comedy-movie">Comedy Movie</option>
+                    <option value="drama-movie">Drama Movie</option>
+                    <option value="horror-movie">Horror Movie</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="seats">Number of Seats:</label>
+                <input type="number" id="seats" name="seats" min="1" max="10" required />
+            </div>
+            <div class="form-group">
+                <label for="showtime">Showtime:</label>
+                <select id="showtime" name="showtime" required>
+                    <option value="">Choose a time</option>
+                    <option value="evening">Evening (7 PM)</option>
+                    <option value="night">Night (9 PM)</option>
+                </select>
+            </div>
+            <button type="submit">Reserve Tickets</button>
+        </form>
+        <div id="reservation-status" class="error-message"></div>
+    </div>
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="app.js"></script>
+    <script src="movies.js"></script>
+</body>
+</html>

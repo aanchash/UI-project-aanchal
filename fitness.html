@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fitness Center Reservation</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Fitness Center Reservation</h1>
+        <button onclick="window.location.href='dashboard.html'">Back to Dashboard</button>
+        <form id="fitness-form">
+            <div class="form-group">
+                <label for="equipment">Select Equipment:</label>
+                <select id="equipment" name="equipment" required>
+                    <option value="">Choose equipment</option>
+                    <option value="treadmill">Treadmill</option>
+                    <option value="weights">Weights</option>
+                    <option value="bike">Exercise Bike</option>
+                    <option value="elliptical">Elliptical</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="date">Preferred Date:</label>
+                <input type="date" id="date" name="date" required />
+            </div>
+            <div class="form-group">
+                <label for="time">Preferred Time Slot:</label>
+                <select id="time" name="time" required>
+                    <option value="">Choose a time slot</option>
+                    <option value="morning">Morning (8 AM - 12 PM)</option>
+                    <option value="afternoon">Afternoon (12 PM - 4 PM)</option>
+                    <option value="evening">Evening (4 PM - 8 PM)</option>
+                </select>
+            </div>
+            <button type="submit">Reserve Equipment</button>
+        </form>
+        <div id="reservation-status" class="error-message"></div>
+    </div>
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="app.js"></script>
+    <script src="fitness.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Party Hall Booking</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Party Hall Booking</h1>
+        <button onclick="window.location.href='dashboard.html'">Back to Dashboard</button>
+        <form id="party-form">
+            <div class="form-group">
+                <label for="hallType">Select Hall Type:</label>
+                <select id="hallType" name="hallType" required>
+                    <option value="">Choose hall type</option>
+                    <option value="birthday">Birthday Party</option>
+                    <option value="wedding">Wedding Party</option>
+                    <option value="engagement">Engagement Party</option>
+                    <option value="business">Business Party</option>
+                    <option value="get-together">Get-Together</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="date">Event Date:</label>
+                <input type="date" id="date" name="date" required />
+            </div>
+            <div class="form-group">
+                <label for="guests">Number of Guests:</label>
+                <input type="number" id="guests" name="guests" min="1" required />
+            </div>
+            <div class="form-group">
+                <label for="specialRequests">Special Requests:</label>
+                <textarea id="specialRequests" name="specialRequests"></textarea>
+            </div>
+            <button type="submit">Book Hall</button>
+        </form>
+        <div id="booking-status" class="error-message"></div>
+    </div>
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="app.js"></script>
+    <script src="party.js"></script>
+</body>
+</html>
