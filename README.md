@@ -1,4 +1,4 @@
-# Cruise Ship Management Web App
+# Cruise Management Web App
 
 This project is a web application for managing cruise ship services for voyagers. It includes login authentication, ordering systems, and reservation features using Firebase.
 
@@ -20,7 +20,7 @@ This project is a web application for managing cruise ship services for voyagers
 
 1. In Firebase Console, go to **Authentication** > **Users**.
 2. Click **Add user**.
-3. Create test users with emails like `voyager1@cruiseship.com` and passwords.
+3. Create test users with emails like `voyager1@cruise.com` and passwords.
 4. Use the Voyager ID part (before @) as the login ID in the app.
 
 ### 3. Running the App Locally
@@ -45,7 +45,7 @@ This project is a web application for managing cruise ship services for voyagers
    firebase init hosting
    ```
    - Select your Firebase project.
-   - Set `public` directory to your project folder (e.g., `CruiseShipManagement`).
+   - Set `public` directory to your project folder (e.g., `CruiseManagementProject`).
    - Choose to configure as a single-page app if desired.
 4. Deploy the app:
    ```
